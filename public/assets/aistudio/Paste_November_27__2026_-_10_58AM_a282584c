@@ -1,0 +1,1311 @@
+# PROJECT EXPANSION: FNAF 1 + FNAF 2 + FNAF 3
+## COMPLETE MULTI-GAME SURVIVAL HORROR COLLECTION
+
+You are an experienced game developer, frontend engineer, horror-game designer, UI artist, and gameplay systems programmer.
+
+I already have a browser-based FNAF 2-inspired game project.
+
+Your task is to expand the existing project into a multi-game survival horror collection containing:
+
+1. Five Nights at Freddy's 1
+2. Five Nights at Freddy's 2
+3. Five Nights at Freddy's 3
+
+The project must contain a polished GAME SELECTION MENU where the player chooses which game to play.
+
+This is an expansion of an existing project.
+
+IMPORTANT:
+- Do not delete the existing FNAF 2 game.
+- Do not overwrite its mechanics.
+- Do not merge all three games into one generic gameplay system.
+- Do not replace the existing FNAF 2 office with the FNAF 1 or FNAF 3 office.
+- Preserve all working FNAF 2 features.
+- Add FNAF 1 and FNAF 3 as separate playable game modes.
+- Each game must have its own environment, map, enemies, mechanics, controls, night progression, and settings.
+
+The final project should feel like a small collection of three complete survival horror games.
+
+Use original or appropriately licensed assets. Where exact original assets are unavailable, create detailed original substitutes that preserve the recognizable visual structure and gameplay.
+
+Do not copy copyrighted game files, sound recordings, or artwork directly.
+
+---
+
+# SECTION 1 — GAME SELECTION MENU
+
+Create a new main menu that appears before the player enters any game.
+
+The menu must be visually polished and functionally complete.
+
+## Main menu appearance
+
+The background should show a darkened restaurant or horror-attraction environment.
+
+Include:
+- A dark room
+- Faded restaurant decorations
+- A distant animatronic silhouette
+- Flickering lights
+- Subtle CRT interference
+- A dark blue, black, and muted red color palette
+
+The menu should feel like an old security terminal or abandoned arcade system.
+
+Use a large title:
+
+FIVE NIGHTS AT FREDDY'S
+
+Below the title, display three large game-selection panels.
+
+## Game selection panels
+
+### GAME 1 — FIVE NIGHTS AT FREDDY'S
+
+Visual:
+- Classic family restaurant
+- Brown and yellow color palette
+- Dark security office
+- Two large security doors
+- A distant bear silhouette
+
+Description:
+"Manage your power. Monitor the cameras. Survive the night."
+
+Button:
+PLAY FNAF 1
+
+### GAME 2 — FIVE NIGHTS AT FREDDY'S 2
+
+Visual:
+- Colorful modern restaurant
+- Toy animatronic silhouettes
+- Dark hallway
+- Two ventilation openings
+- A small music-box symbol
+
+Description:
+"Watch the vents. Wind the music box. Keep the flashlight ready."
+
+Button:
+PLAY FNAF 2
+
+This must launch the existing FNAF 2 implementation.
+
+### GAME 3 — FIVE NIGHTS AT FREDDY'S 3
+
+Visual:
+- Abandoned horror attraction
+- Green and yellow color palette
+- Damaged rabbit silhouette
+- Rusted metal
+- Broken ventilation pipes
+- Old security cameras
+
+Description:
+"Track the threat. Manage system failures. Survive the attraction."
+
+Button:
+PLAY FNAF 3
+
+## Menu functionality
+
+The player must be able to:
+- Select FNAF 1
+- Select FNAF 2
+- Select FNAF 3
+- Open settings
+- View controls
+- Return to the main menu
+- Continue a previously unlocked game
+
+Each game must have its own saved progress.
+
+Do not make the game-selection buttons decorative.
+
+Clicking a game must actually load the corresponding gameplay mode.
+
+---
+
+# SECTION 2 — GAME ARCHITECTURE
+
+Create a modular architecture.
+
+Use separate game modules:
+
+FNAF1Game
+FNAF2Game
+FNAF3Game
+
+Each game must have its own:
+
+- Game state
+- Office rendering
+- Camera system
+- Map
+- Enemy AI
+- Gameplay mechanics
+- Night progression
+- Settings
+- Victory state
+- Game-over state
+
+The game selection menu should only launch the selected game.
+
+Do not share incompatible gameplay mechanics.
+
+For example:
+- FNAF 1 uses power, doors, and hallway lights.
+- FNAF 2 uses the disguise, flashlight, vents, and music box.
+- FNAF 3 uses Springtrap, audio lures, ventilation, and system reboots.
+
+The three games must remain mechanically distinct.
+
+---
+
+# SECTION 3 — FNAF 1: COMPLETE GAME MODE
+
+## 3.1 Gameplay concept
+
+The player is a night security guard at Freddy Fazbear's Pizza.
+
+The player is trapped inside a small security office.
+
+The objective is to survive from 12:00 AM to 6:00 AM.
+
+The player cannot freely walk through the restaurant.
+
+The player must defend two sides of the office while monitoring the animatronics.
+
+The central gameplay loop:
+
+Check cameras → check hallway lights → close doors when necessary → monitor power → repeat.
+
+The player must manage limited electrical power.
+
+---
+
+# SECTION 4 — FNAF 1 OFFICE VISUAL DESIGN
+
+The office must look substantially different from the FNAF 2 office.
+
+## General appearance
+
+The office is a small, rectangular security room.
+
+The player sits behind a desk.
+
+The camera perspective is first-person and fixed.
+
+The office contains:
+- A left security doorway
+- A right security doorway
+- A desk
+- A desk fan
+- A small monitor
+- Papers
+- A metal wall
+- A few faded decorations
+- An electrical control panel
+
+The office should look old, cramped, and poorly maintained.
+
+## Left doorway
+
+The left doorway is positioned on the left side of the office.
+
+It should contain:
+- A large metal security door
+- A narrow hallway
+- A wall-mounted light
+- A red door-control button
+- A white hallway-light button
+
+When the door is open:
+- The hallway is visible.
+- The player can inspect the doorway using the light.
+
+When the door is closed:
+- A heavy metal door covers the entrance.
+- The door should visibly slide or descend into place.
+- The door should produce a mechanical sound.
+
+## Right doorway
+
+The right doorway mirrors the left doorway.
+
+It must have:
+- A metal security door
+- A hallway
+- A hallway light
+- Separate door controls
+
+The left and right doors must operate independently.
+
+## Desk
+
+The desk should contain:
+- A small rotating fan
+- Crumpled paper
+- A paper cup
+- A few pencils
+- A small desk decoration
+
+The fan must rotate continuously.
+
+## Office atmosphere
+
+Include:
+- Dark gray walls
+- Yellowed paint
+- Old electrical cables
+- Faded posters
+- Fluorescent lighting
+- Slight visual noise
+- Shadows near the doorways
+
+The office should be visually detailed but not cluttered.
+
+---
+
+# SECTION 5 — FNAF 1 CAMERA SYSTEM
+
+Create a complete security camera network.
+
+The player raises the camera monitor using the on-screen monitor control.
+
+The camera monitor should:
+- Cover most of the office view.
+- Display a dark security interface.
+- Show camera labels.
+- Display a coherent restaurant map.
+- Use CRT-style distortion.
+- Show animatronic movement.
+- Consume electrical power while active.
+
+## FNAF 1 CAMERA MAP
+
+Create an overhead map of Freddy Fazbear's Pizza.
+
+The map must represent a coherent building layout.
+
+Use room outlines and camera buttons.
+
+The selected camera should be highlighted.
+
+Camera locations:
+
+CAM 1A — SHOW STAGE
+
+A small performance stage.
+
+Include:
+- A stage platform
+- Curtains
+- Microphones
+- Three animatronic positions
+- Dark lighting
+
+CAM 1B — DINING AREA
+
+A large dining room.
+
+Include:
+- Multiple tables
+- Chairs
+- Party decorations
+- Checkerboard floor
+- Hanging lights
+
+CAM 1C — PIRATE COVE
+
+A small attraction area.
+
+Include:
+- A purple or dark curtain
+- Pirate-themed decorations
+- A stage opening
+- A display area for Foxy
+
+The curtain must have multiple states:
+- Closed
+- Slightly open
+- Mostly open
+- Fully open
+
+CAM 2A — WEST HALL
+
+A long hallway leading toward the left office door.
+
+Include:
+- Tiled floor
+- Faded wallpaper
+- Wall decorations
+- A distant doorway
+- Deep shadows
+
+CAM 2B — WEST HALL CORNER
+
+A narrow hallway corner.
+
+Include:
+- A wall
+- A dark corner
+- A doorway
+- A close camera angle
+
+This camera is useful for detecting Bonnie and Foxy.
+
+CAM 3 — SUPPLY CLOSET
+
+A small storage room.
+
+Include:
+- Shelves
+- Boxes
+- Cleaning supplies
+- Spare parts
+- A dim light
+
+CAM 4A — EAST HALL
+
+A hallway leading toward the right office door.
+
+Include:
+- Tiled floor
+- Wall decorations
+- A long perspective
+- Dark corners
+
+CAM 4B — EAST HALL CORNER
+
+A narrow hallway corner.
+
+Include:
+- A doorway
+- A wall
+- Shadows
+- A close camera angle
+
+CAM 5 — BACKSTAGE
+
+A maintenance area.
+
+Include:
+- Spare animatronic heads
+- Endoskeleton parts
+- A workbench
+- Dark curtains
+- A damaged floor
+
+CAM 6 — KITCHEN
+
+A kitchen camera.
+
+The camera should primarily display:
+- Darkness
+- Kitchen ambience
+- Audio cues
+
+The player should not receive a fully clear visual image of the kitchen.
+
+CAM 7 — RESTROOMS
+
+A restroom area.
+
+Include:
+- Two restroom entrances
+- Wall tiles
+- Mirrors
+- Faded decorations
+- Dim fluorescent lighting
+
+The map must be clickable.
+
+Selecting a camera must display its corresponding room.
+
+---
+
+# SECTION 6 — FNAF 1 POWER SYSTEM
+
+Power is the central survival resource.
+
+The player begins with 100% power.
+
+Power decreases over time.
+
+Additional power is consumed when the player uses:
+- The left door
+- The right door
+- The left hallway light
+- The right hallway light
+- The camera monitor
+
+Display:
+- Power percentage
+- Power usage meter
+- Current usage level
+
+The power system must be functional.
+
+## Power usage
+
+Power consumption increases when more systems are active.
+
+Examples:
+- Idle: low consumption
+- Camera active: additional consumption
+- One door closed: additional consumption
+- Two doors closed: high consumption
+- Lights and doors active simultaneously: very high consumption
+
+The player must not be able to keep both doors closed indefinitely.
+
+## Power outage
+
+When power reaches zero:
+
+- The camera monitor becomes unavailable.
+- The hallway lights stop working.
+- The doors open.
+- The office becomes dark.
+- A special power-outage sequence begins.
+
+Freddy may perform a short musical sequence before attacking.
+
+The clock must continue running during the power outage.
+
+If the player reaches 6 AM before the attack finishes, they win.
+
+Otherwise, trigger game over.
+
+---
+
+# SECTION 7 — FNAF 1 ANIMATRONIC AI
+
+Every animatronic must have an individual movement system.
+
+Do not make all characters move identically.
+
+## FREDDY FAZBEAR
+
+Appearance:
+- Brown bear
+- Black top hat
+- Black bow tie
+- Microphone
+- Slightly worn suit
+
+Behavior:
+- Starts on the Show Stage.
+- Moves through the restaurant.
+- Uses the right-side route.
+- Becomes more dangerous later in the night.
+- Is affected by camera monitoring.
+
+Freddy must have a distinct movement pattern.
+
+He should not simply move every few seconds without regard to the player's actions.
+
+## BONNIE
+
+Appearance:
+- Blue-purple rabbit
+- Red bow tie
+- Long ears
+- Guitar or stage accessory
+
+Behavior:
+- Starts on the Show Stage.
+- Moves through the left-side route.
+- Approaches the left office door.
+- Can be detected using the left hallway light.
+
+If Bonnie is outside the left door:
+- The player must close the left door.
+
+If the player ignores him:
+- Trigger an attack.
+
+## CHICA
+
+Appearance:
+- Yellow chicken
+- Orange beak
+- Bib
+- Stage accessories
+
+Behavior:
+- Starts on the Show Stage.
+- Moves through the right-side route.
+- Approaches the right office door.
+- Can be detected using the right hallway light.
+
+If Chica is outside the right door:
+- The player must close the right door.
+
+## FOXY
+
+Appearance:
+- Red fox
+- Pirate-style clothing
+- Hook
+- Damaged mechanical body
+
+Behavior:
+- Starts in Pirate Cove.
+- Has several curtain states.
+- Becomes more active if the player neglects the camera system.
+- Eventually leaves Pirate Cove.
+- Runs through the west hallway toward the left door.
+
+The player must close the left door in time.
+
+Foxy must have a distinct running sequence.
+
+His movement must not be identical to Bonnie's.
+
+## GOLDEN FREDDY
+
+Appearance:
+- Golden bear suit
+- Dark eye sockets
+- Slumped posture
+- Unnatural presence
+
+Behavior:
+- Rare special encounter.
+- Appears through a visual anomaly.
+- Requires a specific reaction.
+- Must not appear so frequently that normal gameplay becomes unfair.
+
+---
+
+# SECTION 8 — FNAF 1 NIGHT PROGRESSION
+
+Create:
+- Night 1
+- Night 2
+- Night 3
+- Night 4
+- Night 5
+- Night 6
+- Custom Night
+
+Night 1:
+- Introduce power management.
+- Low enemy aggression.
+
+Night 2:
+- Increase movement frequency.
+
+Night 3:
+- Increase pressure from Bonnie and Chica.
+
+Night 4:
+- Increase Foxy's activity.
+
+Night 5:
+- High aggression.
+
+Night 6:
+- Difficult survival challenge.
+
+Custom Night:
+- Allow individual animatronic difficulty settings.
+
+The clock must advance from 12 AM to 6 AM.
+
+For the prototype, one complete night should last approximately 7 minutes.
+
+---
+
+# SECTION 9 — FNAF 3: COMPLETE GAME MODE
+
+## 9.1 Gameplay concept
+
+The player is a night guard at Fazbear's Fright.
+
+The attraction is built from old restaurant equipment and horror-themed displays.
+
+The player remains in a security office.
+
+The objective is to survive until 6 AM.
+
+The player has one primary lethal enemy:
+
+SPRINGTRAP.
+
+The player must:
+- Track Springtrap.
+- Use audio lures.
+- Monitor the camera network.
+- Seal ventilation routes.
+- Repair system failures.
+- Avoid Phantom animatronics.
+
+The central gameplay loop:
+
+Find Springtrap → lure him away → inspect vents → repair systems → repeat.
+
+FNAF 3 must not use the FNAF 1 power system.
+
+FNAF 3 must not use the FNAF 2 music box or disguise.
+
+---
+
+# SECTION 10 — FNAF 3 OFFICE VISUAL DESIGN
+
+The office must look completely different from both previous games.
+
+The location is a horror attraction assembled from old restaurant equipment.
+
+## General appearance
+
+The office is a small, dark maintenance room.
+
+Include:
+- A central desk
+- A security monitor
+- A maintenance panel
+- A ventilation interface
+- A dark hallway
+- An office window
+- A doorway
+- Damaged walls
+- Exposed cables
+
+The environment should feel like an abandoned attraction.
+
+## Walls
+
+Use:
+- Peeling wallpaper
+- Mold-like discoloration
+- Scratched paint
+- Rusted metal
+- Old electrical wiring
+- Faded attraction posters
+- Damaged insulation
+
+## Desk
+
+Include:
+- A small desk fan
+- Papers
+- A cup
+- A few tools
+- An old monitor
+- A maintenance terminal
+
+## Lighting
+
+The office should use:
+- Dim greenish fluorescent lighting
+- Occasional flickering
+- Deep shadows
+- Weak emergency lighting
+- A slightly sickly yellow-green color palette
+
+The atmosphere should feel damp, dusty, and neglected.
+
+## Hallway
+
+The hallway should be visible through the office doorway.
+
+It should contain:
+- Dark walls
+- Old attraction decorations
+- Damaged floor tiles
+- A distant shadow
+- A narrow perspective
+
+Springtrap may appear outside the office.
+
+The player must be able to recognize when he is close.
+
+---
+
+# SECTION 11 — FNAF 3 CAMERA SYSTEM
+
+Create a security camera interface.
+
+The player raises the monitor to inspect the attraction.
+
+The camera system must include:
+- Camera selection
+- Camera labels
+- A coherent map
+- Static interference
+- Audio lure controls
+- Ventilation map access
+
+The cameras must show distinct environments.
+
+Springtrap must move between locations.
+
+The player must be able to track him.
+
+## FNAF 3 CAMERA MAP
+
+Create an overhead map of Fazbear's Fright.
+
+The map must contain connected rooms and corridors.
+
+Use a dark green-gray interface.
+
+Camera locations:
+
+CAM 01 — SHOW STAGE
+
+A small attraction stage.
+
+Include:
+- A platform
+- Old curtains
+- Horror decorations
+- Damaged animatronic displays
+
+CAM 02 — MAIN HALL
+
+A long corridor.
+
+Include:
+- Attraction posters
+- Dark walls
+- A distant doorway
+- Damaged decorations
+
+CAM 03 — STORAGE
+
+A storage room.
+
+Include:
+- Old props
+- Boxes
+- Spare parts
+- Rusted shelves
+
+CAM 04 — BACKSTAGE
+
+A maintenance area.
+
+Include:
+- Mechanical parts
+- Old costumes
+- Endoskeleton pieces
+- Workbenches
+
+CAM 05 — WEST HALL
+
+A long hallway.
+
+Include:
+- Peeling walls
+- Dark corners
+- Attraction decorations
+
+CAM 06 — EAST HALL
+
+Another corridor.
+
+Use a different perspective from the west hall.
+
+CAM 07 — PARTS ROOM
+
+A room filled with old animatronic components.
+
+Include:
+- Spare heads
+- Wires
+- Damaged suits
+- Rusted machinery
+
+CAM 08 — SAFE ROOM
+
+A hidden maintenance room.
+
+Include:
+- A dark doorway
+- Old spring-lock suit equipment
+- Damaged walls
+- Unsettling shadows
+
+CAM 09 — VENT ACCESS
+
+A ventilation entrance.
+
+Include:
+- Metal panels
+- Pipes
+- A dark tunnel
+
+CAM 10 — ATTRACTION STORAGE
+
+A large storage room.
+
+Include:
+- Old props
+- Horror displays
+- Damaged furniture
+- A dark corner
+
+## Ventilation map
+
+Create a separate ventilation network.
+
+The ventilation map must contain:
+- Vent connections
+- Vent camera locations
+- Sealing controls
+- Current vent status
+
+The player must be able to identify which ventilation route Springtrap is using.
+
+The map must be functional.
+
+Do not create a decorative map with no gameplay purpose.
+
+---
+
+# SECTION 12 — FNAF 3 AUDIO LURE SYSTEM
+
+The audio lure is the primary defense against Springtrap.
+
+The player can play a sound in a selected camera room.
+
+The sound should attract Springtrap toward that location if he is close enough.
+
+The lure must:
+- Have a cooldown or limited reliability.
+- Work only within a reasonable range.
+- Fail if the audio system is broken.
+- Produce a recognizable sound.
+- Be selectable from the camera interface.
+
+The player must not be able to lure Springtrap across the entire map instantly.
+
+The audio lure must respect the map's room connections.
+
+If Springtrap is in a ventilation shaft:
+- The audio lure should not directly pull him through the vent.
+- The player must use the ventilation system.
+
+---
+
+# SECTION 13 — FNAF 3 VENTILATION SYSTEM
+
+Ventilation is a major survival mechanic.
+
+The player must monitor the vent network.
+
+If Springtrap enters a vent:
+- Display his location on the vent map.
+- Allow the player to seal the relevant vent.
+- Prevent him from reaching the office through that sealed route.
+
+The player must be able to:
+- Inspect vent cameras.
+- Seal vents.
+- Reopen vents.
+- Identify sealed routes.
+
+Vent sealing must be functional.
+
+The ventilation system must also be vulnerable to malfunction.
+
+If ventilation fails:
+- The office becomes visually distorted.
+- The player experiences hallucination-like effects.
+- Phantom encounters become more dangerous.
+- Springtrap may become more aggressive.
+
+---
+
+# SECTION 14 — FNAF 3 SYSTEM REBOOT PANEL
+
+Create a maintenance panel.
+
+The panel must contain three systems:
+
+1. AUDIO
+2. CAMERA
+3. VENTILATION
+
+Each system has a status:
+- ONLINE
+- ERROR
+- REBOOTING
+
+When a system fails:
+- Display a warning.
+- Disable its associated functionality.
+- Allow the player to reboot it.
+
+The player must be able to:
+- Reboot Audio
+- Reboot Camera
+- Reboot Ventilation
+- Reboot All
+
+Rebooting must take several seconds.
+
+The player remains vulnerable during rebooting.
+
+The game must not pause while the player repairs systems.
+
+The maintenance panel should look like an old industrial control terminal.
+
+Include:
+- Green and red indicator lights
+- System labels
+- Mechanical buttons
+- Small status screens
+- Warning text
+- A progress indicator
+
+---
+
+# SECTION 15 — SPRINGTRAP AI
+
+Springtrap is the primary lethal enemy.
+
+Appearance:
+- Damaged green-yellow rabbit suit
+- Torn fabric
+- Exposed wires
+- Rusted mechanical parts
+- Dark eye sockets
+- Unnatural posture
+
+He must look like a damaged spring-lock animatronic.
+
+His movement must be logical.
+
+He should:
+- Start in a random suitable camera location.
+- Move through connected rooms.
+- Approach the office gradually.
+- Use ventilation routes.
+- Respond to audio lures.
+- Become more aggressive as the night progresses.
+
+Springtrap must have the following states:
+
+IDLE
+MOVING
+CAMERA_VISIBLE
+AUDIO_LURED
+VENT_ENTERED
+VENT_CRAWLING
+VENT_SEALED
+NEAR_OFFICE
+OFFICE_ATTACK
+RETREATING
+
+If Springtrap reaches the office:
+- Display a brief warning or visual sequence.
+- Trigger a short jumpscare.
+- End the night.
+
+Springtrap must not be defeated by:
+- Doors
+- Flashlights
+- Disguises
+- Music boxes
+
+His primary counter is the audio lure and ventilation management.
+
+---
+
+# SECTION 16 — PHANTOM ANIMATRONICS
+
+Phantom animatronics are hallucination-like threats.
+
+They should not behave like ordinary lethal enemies.
+
+Their primary purpose is to disrupt the player's systems.
+
+Create individual phantom behaviors.
+
+## PHANTOM FREDDY
+
+Appearance:
+- Burnt or damaged Freddy-like silhouette
+- Dark body
+- Glowing eyes
+
+Behavior:
+- Appears outside the office.
+- Creates visual interference.
+- Can trigger a system malfunction.
+
+## PHANTOM FOXY
+
+Appearance:
+- Damaged fox silhouette
+- Distorted mechanical body
+
+Behavior:
+- Appears suddenly near the office.
+- Creates a brief jumpscare.
+- Disrupts a system.
+
+## PHANTOM CHICA
+
+Appearance:
+- Damaged yellow silhouette
+- Distorted face
+
+Behavior:
+- Appears on selected cameras.
+- Creates a visual disruption.
+- Can interfere with the audio system.
+
+## PHANTOM MANGLE
+
+Appearance:
+- White and pink mechanical silhouette
+- Exposed wires
+- Distorted limbs
+
+Behavior:
+- Appears on selected cameras.
+- Produces static.
+- Can interfere with the camera system.
+
+## PHANTOM BALLOON BOY
+
+Appearance:
+- Small childlike silhouette
+- Distorted face
+
+Behavior:
+- Appears on cameras.
+- Causes ventilation disruption.
+
+## PHANTOM PUPPET
+
+Appearance:
+- Tall, thin silhouette
+- White mask
+- Dark body
+
+Behavior:
+- Appears in the office.
+- Creates a temporary visual obstruction.
+- Causes a system malfunction.
+
+Phantoms must:
+- Have distinct appearances.
+- Have distinct triggers.
+- Produce clear warning cues.
+- Avoid becoming unfairly frequent.
+
+---
+
+# SECTION 17 — FNAF 3 NIGHT PROGRESSION
+
+Create:
+- Night 1
+- Night 2
+- Night 3
+- Night 4
+- Night 5
+- Night 6
+
+Night 1:
+- Tutorial.
+- Low system failure rate.
+- Springtrap inactive or minimally threatening.
+
+Night 2:
+- Springtrap becomes active.
+- Introduce audio lures.
+
+Night 3:
+- Introduce ventilation pressure.
+- Increase Phantom encounters.
+
+Night 4:
+- Increase system failures.
+- Increase Springtrap movement.
+
+Night 5:
+- High difficulty.
+- Multiple systems may fail.
+
+Night 6:
+- Extremely difficult survival challenge.
+
+The game must become progressively harder.
+
+---
+
+# SECTION 18 — FNAF 3 ENDINGS AND EXTRA CONTENT
+
+Add a basic ending system.
+
+After completing Night 5:
+- Display the main ending.
+- Unlock Night 6.
+
+Optional:
+- Add a secret minigame menu.
+- Add hidden camera events.
+- Add a secret ending progression.
+
+If secret minigames are implemented:
+- Make them accessible from a separate menu.
+- Use original or appropriately licensed assets.
+- Do not allow them to break the main survival game.
+
+The first priority is the playable night system.
+
+---
+
+# SECTION 19 — CONTROLS
+
+Use mouse controls for all three games.
+
+Provide keyboard shortcuts where useful.
+
+## FNAF 1
+
+- Mouse — Interact with office controls.
+- Left door button — Close or open the left door.
+- Left light button — Inspect the left hallway.
+- Right door button — Close or open the right door.
+- Right light button — Inspect the right hallway.
+- Monitor control — Raise or lower the camera monitor.
+- Camera map — Select cameras.
+- ESC — Pause.
+
+## FNAF 2
+
+Preserve the existing controls:
+- CTRL — Flashlight.
+- SPACE — Camera monitor.
+- Q — Disguise.
+- A — Left vent light.
+- D — Right vent light.
+- E — Hold to wind the music box on CAM 11.
+- Mouse — Interface controls.
+
+## FNAF 3
+
+- Mouse — Interface controls.
+- Monitor control — Raise or lower the camera monitor.
+- Camera map — Select cameras.
+- Audio button — Play an audio lure.
+- Vent map — Inspect ventilation.
+- Vent control — Seal or reopen vents.
+- Maintenance panel — Reboot systems.
+- ESC — Pause.
+
+The controls must be clearly displayed in the settings menu.
+
+---
+
+# SECTION 20 — SAVE SYSTEM
+
+Create separate save data for each game.
+
+Save:
+- Unlocked nights
+- Completed nights
+- Custom Night settings
+- Audio settings
+- Display settings
+- Control preferences
+
+Use browser local storage.
+
+The player must be able to leave one game and enter another without losing progress.
+
+Do not share night progression between games.
+
+---
+
+# SECTION 21 — TESTING
+
+Before declaring the project complete, test each game independently.
+
+## FNAF 1 tests
+
+- Start a night.
+- Open and close the left door.
+- Open and close the right door.
+- Use both hallway lights.
+- Open the camera monitor.
+- Switch cameras.
+- Observe animatronic movement.
+- Confirm power drains correctly.
+- Confirm power outage works.
+- Survive until 6 AM.
+- Trigger game over.
+
+## FNAF 2 tests
+
+- Confirm the original game still works.
+- Confirm the disguise.
+- Confirm the flashlight.
+- Confirm both vents.
+- Confirm the music box.
+- Confirm all camera locations.
+- Confirm night progression.
+
+## FNAF 3 tests
+
+- Start a night.
+- Track Springtrap.
+- Play an audio lure.
+- Confirm lure range.
+- Inspect ventilation.
+- Seal a vent.
+- Reboot the audio system.
+- Reboot the camera system.
+- Reboot ventilation.
+- Encounter a Phantom.
+- Survive until 6 AM.
+- Trigger game over.
+
+## Game selection tests
+
+- Launch FNAF 1 from the selection menu.
+- Return to the main menu.
+- Launch FNAF 2.
+- Return to the main menu.
+- Launch FNAF 3.
+- Confirm all three games retain separate progress.
+- Confirm no game overwrites another game's mechanics.
+
+---
+
+# FINAL REQUIREMENT
+
+Build the actual playable project.
+
+Do not stop at:
+- A design document
+- A menu mockup
+- A screenshot
+- A static interface
+- Pseudocode
+- A list of mechanics
+
+The game selection menu must work.
+
+FNAF 1 must be playable.
+
+FNAF 2 must remain playable.
+
+FNAF 3 must be playable.
+
+Each game must have its own visual identity and gameplay systems.
+
+Prioritize functional gameplay first, then visual polish.
+
+If a feature is too complex to implement perfectly, create a functional approximation and clearly identify it.
+
+The final result should feel like a complete three-game FNAF survival horror collection.

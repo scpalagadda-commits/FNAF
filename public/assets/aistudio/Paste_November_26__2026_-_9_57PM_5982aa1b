@@ -1,0 +1,1379 @@
+# PROJECT: FIVE NIGHTS AT FREDDY'S 2 — COMPLETE BROWSER GAME RECREATION
+
+## ROLE
+
+You are an experienced survival-horror game developer, frontend engineer, 2D game artist, UI/UX designer, sound designer, and enemy-AI programmer.
+
+Your task is to create a highly detailed, playable browser-based survival horror game inspired by the gameplay structure of Five Nights at Freddy's 2.
+
+This is a complete game-development project, not a concept document, not a static mockup, and not a collection of disconnected screens.
+
+The game should recreate the recognizable gameplay loop, camera-based surveillance, office layout, animatronic behavior, music-box pressure, flashlight mechanics, disguise system, night progression, and atmosphere of FNAF 2.
+
+Use original or appropriately licensed assets. If exact original assets are unavailable, create visually detailed original substitutes that preserve the recognizable mechanical and environmental design.
+
+Do not simplify the game into a generic horror game with random enemies.
+
+The goal is to create a faithful gameplay recreation with a highly detailed visual presentation.
+
+---
+
+# 1. TECHNICAL REQUIREMENTS
+
+Build a complete playable browser game.
+
+Preferred technology:
+- HTML5
+- CSS
+- JavaScript
+- Canvas or a suitable 2D game framework
+- Web Audio API for sound effects where appropriate
+
+Requirements:
+
+- The game must run in a browser.
+- The game must be playable with keyboard and mouse.
+- The game must have a functioning main menu.
+- The game must have a complete survival loop.
+- The game must include actual enemy AI.
+- The game must have a working camera interface.
+- The game must have a functioning music-box system.
+- The game must include a working flashlight.
+- The game must include a functioning disguise mechanic.
+- The game must include a real game-over state.
+- The game must include a real victory state.
+- The game must save progress locally.
+- All buttons must perform their intended actions.
+- All visual elements must respond to gameplay state.
+
+Do not use fake buttons or decorative controls.
+
+Do not make the game dependent on external services that could prevent it from running.
+
+If the project becomes too large, implement it in a modular architecture.
+
+Keep separate systems for:
+- Game state
+- Office rendering
+- Camera rendering
+- Enemy AI
+- Music box
+- Flashlight
+- Disguise
+- Audio
+- Night progression
+- Menu
+- Settings
+- Save system
+
+---
+
+# 2. GAME OVERVIEW
+
+The player is a night security guard working inside a large children's entertainment restaurant.
+
+The player remains seated in a security office.
+
+The player cannot freely walk through the building.
+
+The objective is to survive from 12:00 AM until 6:00 AM.
+
+There are no conventional security doors.
+
+Instead, the player must defend themselves using:
+
+- A security camera monitor
+- A flashlight
+- Two ventilation lights
+- A Freddy-style disguise
+- A music box
+- Audio cues
+- Fast reactions
+
+The game should create pressure through simultaneous responsibilities.
+
+The player must constantly decide whether to:
+
+- Check the hallway
+- Check the left vent
+- Check the right vent
+- Raise the camera monitor
+- Wind the music box
+- Wear the disguise
+- Use the flashlight
+
+The player should never feel completely safe.
+
+The central gameplay loop must be:
+
+Check the music box → lower the monitor → inspect the hallway → inspect the vents → react to threats → repeat.
+
+---
+
+# 3. VISUAL STYLE AND ART DIRECTION
+
+The visual presentation is extremely important.
+
+Do not create a flat, empty, generic horror interface.
+
+The game should feel like a late-1980s or early-1990s family entertainment restaurant that has become unsettling during the night.
+
+Visual style:
+
+- Stylized 2D pre-rendered horror environment
+- Slightly exaggerated proportions
+- Old commercial interior design
+- Faded children's decorations
+- Worn plastic and metal
+- Dirty tile floors
+- Dark corners
+- Fluorescent ceiling lighting
+- CRT monitor distortion
+- Grainy security footage
+- Deep shadows
+- Muted colors
+- Strong contrast between cheerful daytime decoration and nighttime darkness
+
+The environment should look like a real building rather than a collection of abstract rooms.
+
+Use carefully designed textures.
+
+Include:
+- Scratches on painted walls
+- Dust on surfaces
+- Fingerprints on glass
+- Faded posters
+- Old electrical cables
+- Small pieces of paper
+- Confetti
+- Scuffed floor tiles
+- Rust around metal edges
+- Worn fabric on animatronics
+- Plastic reflections
+- Uneven lighting
+
+The building must appear maintained enough to function, but old enough to feel unsettling.
+
+Avoid excessive gore.
+
+The horror should come from:
+- Darkness
+- Unnatural movement
+- Mechanical sounds
+- Uncomfortable character appearances
+- Sudden visual changes
+- The feeling of being watched
+
+---
+
+# 4. MAIN MENU
+
+Create a polished main menu.
+
+The screen should show a darkened restaurant environment.
+
+In the background:
+- A distant stage
+- A barely visible animatronic silhouette
+- Flickering fluorescent lights
+- Subtle camera interference
+- A dark blue-black color palette
+
+The title should appear in large, slightly distressed lettering.
+
+Buttons:
+
+- NEW GAME
+- CONTINUE
+- NIGHT SELECT
+- CUSTOM NIGHT
+- SETTINGS
+- CREDITS
+
+The buttons should look like old arcade or restaurant equipment interfaces.
+
+Use subtle hover animations.
+
+When the player selects New Game:
+
+1. Display a short night-introduction screen.
+2. Show the current night number.
+3. Transition into the office.
+4. Begin the night.
+
+The main menu must be fully functional.
+
+---
+
+# 5. THE SECURITY OFFICE — COMPLETE VISUAL DESCRIPTION
+
+The office is the most important environment in the game.
+
+The player views the room from a fixed first-person perspective.
+
+The camera must not move freely around the building.
+
+The office should occupy the entire screen.
+
+## General layout
+
+The room is rectangular and relatively small.
+
+The player is seated behind a central desk.
+
+The front wall contains a large, dark hallway entrance.
+
+The left wall contains a ventilation opening.
+
+The right wall contains another ventilation opening.
+
+The office should feel cramped, with the player trapped between three possible entrances.
+
+## Front hallway
+
+The hallway is directly ahead of the player.
+
+It should appear as a long rectangular opening.
+
+The hallway extends into darkness.
+
+Its walls should have faded wallpaper and occasional decorative patterns.
+
+The floor should contain black-and-white tiles.
+
+At the far end, a small amount of ambient light should reveal the hallway's depth.
+
+The hallway must not be completely black under all circumstances.
+
+When the flashlight is activated:
+- The center of the hallway becomes brightly illuminated.
+- The beam has a circular or slightly rectangular shape.
+- The edges of the beam fade gradually.
+- Dust particles may become visible.
+- Animatronic eyes or silhouettes may appear in the darkness.
+
+When the flashlight is deactivated:
+- The hallway becomes dark again.
+- Some distant shapes may remain barely visible.
+
+The hallway must support several visual states:
+
+1. Empty hallway.
+2. Distant animatronic.
+3. Animatronic approaching.
+4. Animatronic directly outside the office.
+5. Animatronic entering the office.
+6. Rare special apparition.
+
+## Left ventilation shaft
+
+The left vent is positioned on the left wall.
+
+It should have:
+- A rectangular metal frame
+- Dark interior
+- Visible screws
+- Scratches
+- Slightly bent metal edges
+- A small light above or beside the opening
+
+The vent should look deep enough that the player cannot see its entire interior.
+
+When the left vent light is activated:
+- The vent interior becomes illuminated.
+- An approaching animatronic may be visible.
+- The light should create reflections on the metal frame.
+
+## Right ventilation shaft
+
+The right vent mirrors the general design of the left vent.
+
+However, do not make the two vents identical in every detail.
+
+The right vent should have:
+- Slightly different scratches
+- Different cable placement
+- Different shadow patterns
+- A distinct visual composition
+
+Both vents must be interactive.
+
+## Central desk
+
+The desk is directly in front of the player.
+
+It should contain:
+
+- A small desk fan
+- Crumpled paper
+- A paper cup
+- A few pencils
+- A small desk lamp or decorative object
+- Worn wood or laminate texture
+- Scratches and stains
+
+The fan should rotate continuously.
+
+The paper cup should remain stationary.
+
+The desk should partially occupy the lower part of the screen.
+
+The desk must not obstruct the player's view of the hallway.
+
+## Ceiling
+
+The ceiling should contain:
+- Fluorescent lights
+- Hanging decorative stars
+- Electrical cables
+- Small shadows
+- Occasional flickering
+
+The lights should create an uncomfortable atmosphere.
+
+Do not make the entire office uniformly illuminated.
+
+## Walls and decorations
+
+Include:
+- Children's drawings
+- A colorful restaurant poster
+- Faded celebratory decorations
+- Warning signs
+- Old electrical wiring
+- A few pieces of hanging paper
+- A slightly dirty wallpaper texture
+
+The decorations should appear cheerful but unsettling in the dark.
+
+## Office visual states
+
+Create separate office states:
+
+- Normal office
+- Flashlight active
+- Left vent illuminated
+- Right vent illuminated
+- Camera monitor raised
+- Disguise worn
+- Balloon Boy inside
+- Mangle hanging from the ceiling
+- Animatronic occupying the office
+- Rare Golden Freddy appearance
+- Game-over transition
+
+Each state must have an actual visual change.
+
+---
+
+# 6. CAMERA MONITOR SYSTEM
+
+Create a complete security camera interface.
+
+The player raises the monitor to access the camera network.
+
+The monitor must cover most of the office view.
+
+The interface should resemble an old security system.
+
+Visual elements:
+- Dark gray interface
+- CRT-style image
+- Camera identification label
+- Static interference
+- Small map
+- Selected camera indicator
+- Camera switching buttons
+- Music-box control when viewing CAM 11
+
+The camera system must be fully interactive.
+
+The player must be able to select cameras using the map.
+
+Each camera must display a distinct room.
+
+Do not use the same background image for every camera.
+
+The camera images should have:
+- Slightly distorted perspective
+- Low-resolution appearance
+- Grain
+- Occasional static
+- Fixed camera angle
+- Darkened corners
+- A timestamp or camera label
+
+The animatronics must change positions between camera feeds.
+
+The camera monitor should not freeze the enemies.
+
+Enemy movement continues while the player is viewing cameras.
+
+The player must remain vulnerable while the monitor is raised.
+
+---
+
+# 7. COMPLETE CAMERA MAP
+
+Create a recognizable overhead camera map inspired by the restaurant layout.
+
+The map should appear in the lower-right or side section of the camera interface.
+
+Use a dark background with pale room outlines.
+
+Each camera location must be represented by a rectangular or rounded camera button.
+
+The selected camera should glow or change color.
+
+Display a label such as:
+
+CAM 01
+
+The map should be readable at a glance.
+
+Do not create a random collection of disconnected camera buttons.
+
+The map must represent a coherent building.
+
+## Camera locations
+
+CAM 01 — PARTY ROOM 1
+
+A colorful party room with:
+- Long tables
+- Party hats
+- Paper decorations
+- Balloons
+- Black-and-white tiled floor
+- Faded wall decorations
+
+CAM 02 — PARTY ROOM 2
+
+A second party room.
+
+Include:
+- Striped tablecloths
+- Small party tables
+- Chairs
+- Paper stars
+- Wall banners
+- A slightly different layout from Party Room 1
+
+CAM 03 — PARTY ROOM 3
+
+A third party room.
+
+Include:
+- Several tables
+- Colorful decorations
+- Balloons
+- A checkerboard floor
+- A dark hallway connection
+
+CAM 04 — PARTY ROOM 4
+
+A fourth party room.
+
+Include:
+- Tables
+- Party decorations
+- A banner
+- Chairs
+- A distinct camera angle
+
+CAM 05 — LEFT AIR VENT
+
+A narrow ventilation passage.
+
+Include:
+- Metal walls
+- Pipes
+- Dark corners
+- A long rectangular tunnel
+- A camera mounted near the entrance
+
+CAM 06 — RIGHT AIR VENT
+
+Another ventilation passage.
+
+The camera angle should be different from CAM 05.
+
+CAM 07 — MAIN HALL
+
+A long hallway.
+
+Include:
+- A tiled floor
+- Faded wallpaper
+- Wall decorations
+- A distant doorway
+- Strong darkness near the end
+
+This camera is important for tracking Withered Foxy and hallway threats.
+
+CAM 08 — PARTS AND SERVICE
+
+A maintenance room.
+
+Include:
+- Spare animatronic heads
+- Mechanical parts
+- Endoskeleton frames
+- Workbenches
+- Electrical cables
+- Tools
+- Dim industrial lighting
+
+The room should feel abandoned and uncomfortable.
+
+CAM 09 — SHOW STAGE
+
+The main performance stage.
+
+Include:
+- A dark red or purple curtain
+- Stage lights
+- Microphones
+- A platform
+- Decorative stars
+- Three performance positions
+
+The Toy animatronics begin here.
+
+CAM 10 — GAME AREA
+
+A children's arcade or game room.
+
+Include:
+- Arcade machines
+- Prize displays
+- Colorful wall decorations
+- Tables
+- A checkered floor
+- Dim overhead lighting
+
+CAM 11 — PRIZE CORNER
+
+This is one of the most important cameras.
+
+Include:
+- A small prize counter
+- Shelves of toys
+- Colorful prizes
+- A music-box display
+- A mechanical winding interface
+- A dark corner where the Puppet is concealed
+
+The music-box control must appear when this camera is selected.
+
+CAM 12 — KID'S COVE
+
+A small children's attraction.
+
+Include:
+- A colorful decorative backdrop
+- A small stage or display
+- Toy decorations
+- A curtain or enclosure
+- A distinctive Mangle display area
+
+This camera is important for tracking Mangle.
+
+## Camera behavior
+
+When a camera is selected:
+- The camera image changes immediately or with a short transition.
+- The camera label updates.
+- The map selection updates.
+- The enemy positions update.
+- The player can wind the music box on CAM 11.
+
+When the monitor is lowered:
+- The office returns.
+- The camera interface disappears.
+- The player can use the hallway flashlight and vent lights.
+
+---
+
+# 8. MUSIC BOX SYSTEM
+
+The music box is a central survival mechanic.
+
+It is located in the Prize Corner.
+
+The player must regularly wind it.
+
+The music-box meter decreases continuously.
+
+The meter should be represented by:
+- A circular winding indicator or horizontal meter
+- A winding animation
+- A warning color when low
+- A critical warning when nearly empty
+
+When the player views CAM 11:
+- Display a winding button.
+- Allow the player to click and hold it.
+- Allow an optional keyboard winding shortcut.
+- Increase the meter while the control is held.
+
+Use E as the default optional keyboard winding key.
+
+The keyboard shortcut must work only while CAM 11 is selected.
+
+The player must also be able to wind the box with the mouse.
+
+Releasing the winding control immediately stops the process.
+
+The music box must not refill automatically.
+
+The music-box timer must continue decreasing while the player checks other cameras or the office.
+
+If the meter reaches zero:
+- Trigger a warning sequence.
+- Activate the Puppet's attack behavior.
+- Give the player a short, clearly signaled final reaction window.
+- If the player fails, trigger game over.
+
+The music box must create constant pressure without becoming impossible to manage.
+
+---
+
+# 9. FLASHLIGHT SYSTEM
+
+The flashlight is used to inspect the main hallway.
+
+It is also the primary defense against Withered Foxy.
+
+## Controls
+
+On PC:
+- Hold CTRL to activate the flashlight.
+
+The flashlight must only remain active while CTRL is held.
+
+When CTRL is released, the flashlight turns off.
+
+The flashlight must have:
+- A battery meter
+- A visual beam
+- A gradual battery drain
+- A low-battery warning
+- A disabled state
+
+The beam should illuminate the hallway realistically.
+
+Do not simply brighten the entire screen.
+
+Use a localized beam with:
+- Bright center
+- Soft edges
+- Slight falloff
+- Subtle dust particles
+
+## Flashlight interactions
+
+The flashlight must:
+- Reveal hallway threats.
+- Temporarily repel Withered Foxy.
+- Provide limited visibility.
+- Consume battery.
+- Become unavailable if Balloon Boy disables it.
+
+The player should use short flashes rather than holding the flashlight continuously.
+
+The battery should recover or recharge according to the selected implementation, but it must not be unlimited during a night.
+
+---
+
+# 10. VENT LIGHTS
+
+The left and right vent lights must be separate controls.
+
+The player must be able to inspect each vent independently.
+
+The lights should illuminate the vent interior.
+
+They should not consume flashlight battery.
+
+When an animatronic is visible in a vent:
+- Display its silhouette or face.
+- Play a distinctive ventilation sound.
+- Give the player a short reaction window.
+- Allow the player to wear the disguise.
+
+The player must not be able to inspect both vents simultaneously unless the implementation deliberately supports that interface.
+
+---
+
+# 11. FREDDY-STYLE DISGUISE
+
+The player has a wearable animatronic disguise.
+
+The disguise is the primary defense against most office threats.
+
+## Controls
+
+Use:
+- Q as an optional keyboard shortcut.
+- A clickable on-screen disguise control.
+
+The disguise must be toggleable.
+
+When activated:
+- A mask-like visual transition occurs.
+- The screen becomes partially obstructed.
+- The player's perspective changes slightly.
+- The office becomes less visible.
+
+The disguise must not protect against every enemy.
+
+The player cannot wind the music box while wearing it.
+
+The player cannot freely interact with the camera monitor while wearing it.
+
+The player must wait until the threat retreats before removing the disguise.
+
+Do not make the disguise automatically defeat every enemy.
+
+---
+
+# 12. ANIMATRONIC VISUAL DESIGN
+
+Every animatronic must have a distinct appearance.
+
+Do not represent every enemy as a simple black silhouette.
+
+Create detailed mechanical character designs.
+
+## TOY FREDDY
+
+Appearance:
+- Rounded brown bear body
+- Smooth plastic shell
+- Red cheeks
+- Black top hat
+- Black bow tie
+- Friendly stage expression
+- Slightly glossy surface
+
+During the night:
+- His eyes become darker.
+- His expression becomes more unsettling.
+- His movements become slower and more deliberate.
+
+## TOY BONNIE
+
+Appearance:
+- Blue-purple rabbit body
+- Long ears
+- Red bow tie
+- Smooth plastic shell
+- Bright facial features
+
+His movement should feel unnaturally smooth.
+
+He approaches through the ventilation system.
+
+## TOY CHICA
+
+Appearance:
+- Yellow chicken body
+- Orange beak
+- Pink or colorful accessories
+- Smooth plastic shell
+- Cheerful stage design
+
+Her nighttime appearance should feel less friendly.
+
+## MANGLE
+
+Appearance:
+- White and pink mechanical body
+- Exposed endoskeleton
+- Multiple mechanical limbs
+- Damaged outer shell
+- Visible wires
+- Unusual head orientation
+
+Mangle should look physically unstable.
+
+Her movement should involve:
+- Crawling
+- Hanging
+- Unnatural rotation
+- Mechanical limb movement
+
+She should produce distinctive static sounds.
+
+## BALLOON BOY
+
+Appearance:
+- Small childlike animatronic
+- Round face
+- Striped clothing
+- Balloon
+- Small sign
+
+His appearance should be cheerful but uncomfortable.
+
+He must be able to disable the flashlight after entering the office.
+
+## WITHERED FREDDY
+
+Appearance:
+- Damaged brown bear suit
+- Torn outer fabric
+- Exposed endoskeleton
+- Missing or damaged facial components
+- Heavy mechanical proportions
+
+His movement should feel heavy and threatening.
+
+## WITHERED BONNIE
+
+Appearance:
+- Damaged blue-purple rabbit
+- Missing or heavily damaged facial components
+- Exposed endoskeleton
+- Torn suit
+- Long mechanical limbs
+
+His office appearance should be visually striking.
+
+## WITHERED CHICA
+
+Appearance:
+- Damaged yellow chicken suit
+- Broken jaw
+- Exposed mechanical structure
+- Torn fabric
+- Unnatural posture
+
+Her movement should be slow but threatening.
+
+## WITHERED FOXY
+
+Appearance:
+- Damaged red fox animatronic
+- Exposed mechanical limbs
+- Hook
+- Torn pirate-style clothing
+- Long snout
+- Sharp mechanical silhouette
+
+He should appear in the main hallway.
+
+His movement should be faster and more aggressive than most enemies.
+
+## THE PUPPET
+
+Appearance:
+- Tall, thin black body
+- White mask
+- Long limbs
+- Purple or dark clothing details
+- White facial markings
+- Unnaturally still posture
+
+The Puppet must be visually connected to the music box.
+
+Do not make it behave like an ordinary hallway enemy.
+
+## GOLDEN FREDDY
+
+Appearance:
+- Yellow-gold bear suit
+- Dark eye sockets
+- Slumped posture
+- Unnatural presence
+
+Golden Freddy should be a rare special encounter.
+
+---
+
+# 13. ENEMY AI AND MOVEMENT
+
+Every animatronic must have a functioning state machine.
+
+Enemy states:
+
+- IDLE
+- STAGE
+- MOVING
+- CAMERA_VISIBLE
+- HALLWAY
+- VENT_APPROACH
+- VENT_OCCUPIED
+- OFFICE
+- ATTACK
+- RETREAT
+- DISABLED
+
+Each enemy must have:
+- A starting location
+- A movement route
+- An aggression value
+- A movement timer
+- A target location
+- A defensive counter
+- A retreat condition
+- A game-over condition
+
+Enemy movement must be logical.
+
+Do not make enemies teleport randomly without explanation.
+
+Enemies should move through their assigned rooms.
+
+Their positions must update on the camera system.
+
+Their movement frequency should increase as the night progresses.
+
+The player must be able to see the consequences of ignoring a threat.
+
+## Toy Freddy
+
+Starts on CAM 09 — Show Stage.
+
+Moves through the restaurant and approaches the main hallway.
+
+If he enters the office:
+- The player must wear the disguise.
+- He remains present for a short period.
+- He retreats if the player reacts correctly.
+
+## Toy Bonnie
+
+Starts on the Show Stage.
+
+Moves through the right-side route.
+
+Can appear in CAM 06 — Right Air Vent.
+
+If he reaches the office:
+- The player must wear the disguise.
+
+## Toy Chica
+
+Starts on the Show Stage.
+
+Moves through the left-side route.
+
+Can appear in CAM 05 — Left Air Vent.
+
+If she reaches the office:
+- The player must wear the disguise.
+
+## Mangle
+
+Starts in Kid's Cove.
+
+Moves through the restaurant and ventilation system.
+
+Produces distinctive static audio.
+
+Can enter the office and occupy the ceiling area.
+
+The player must wear the disguise until Mangle retreats.
+
+## Balloon Boy
+
+Moves through the restaurant and left ventilation route.
+
+If he reaches the office:
+- Disable the flashlight.
+- Disable or interfere with vent lights if appropriate.
+- Play a distinctive audio cue.
+
+He should create a serious secondary threat.
+
+## Withered Freddy
+
+Starts in Parts and Service or another suitable maintenance location.
+
+Moves through the hallway.
+
+If he reaches the office:
+- The player must wear the disguise.
+
+## Withered Bonnie
+
+Starts in Parts and Service.
+
+Moves through the left ventilation route.
+
+He should be a fast and dangerous threat.
+
+## Withered Chica
+
+Starts in Parts and Service.
+
+Moves through the restaurant and ventilation routes.
+
+She should have a distinct movement pattern.
+
+## Withered Foxy
+
+Starts in Parts and Service.
+
+Moves toward the main hallway.
+
+The player must repeatedly flash the flashlight to repel him.
+
+The disguise must not work against him.
+
+## The Puppet
+
+Remains controlled by the music-box system.
+
+The Puppet must not wander randomly through the building.
+
+If the music box becomes depleted:
+- Begin an escalation sequence.
+- Display a warning.
+- Activate the Puppet's attack behavior.
+
+---
+
+# 14. RARE ENCOUNTERS AND EASTER EGGS
+
+Add optional rare encounters.
+
+These should be uncommon and should not interfere with normal gameplay.
+
+Possible events:
+- Golden Freddy apparition
+- Shadow Bonnie appearance
+- Shadow Freddy appearance
+- Rare endoskeleton camera appearance
+- Unusual office hallucination
+- Brief visual distortion
+
+Rare encounters should:
+- Have low probability.
+- Use distinct visual effects.
+- Avoid making normal survival unfair.
+- Be configurable or disableable.
+
+---
+
+# 15. NIGHT PROGRESSION
+
+Create the following progression:
+
+NIGHT 1:
+- Introduce the office.
+- Introduce the camera system.
+- Introduce the music box.
+- Low enemy aggression.
+
+NIGHT 2:
+- Increase movement frequency.
+- Introduce additional enemies.
+
+NIGHT 3:
+- Increase pressure from hallway and vent threats.
+
+NIGHT 4:
+- Reduce reaction windows.
+- Increase music-box pressure.
+
+NIGHT 5:
+- High aggression.
+- More simultaneous threats.
+
+NIGHT 6:
+- Difficult survival challenge.
+
+CUSTOM NIGHT:
+- Allow individual enemy difficulty settings.
+
+The game must become progressively harder.
+
+Do not simply increase enemy speed without changing behavior.
+
+---
+
+# 16. CLOCK AND SURVIVAL SYSTEM
+
+The night begins at 12:00 AM.
+
+The clock advances automatically.
+
+The player wins when the clock reaches 6:00 AM.
+
+For the prototype:
+- One complete night should last approximately 7 minutes.
+- The night duration should be configurable.
+
+Display the current time in the office.
+
+The clock must update smoothly.
+
+At 6:00 AM:
+- Stop enemy attacks.
+- Trigger a victory transition.
+- Display a short victory screen.
+- Unlock the next night.
+
+---
+
+# 17. GAME OVER
+
+If the player fails a defensive mechanic:
+- Trigger a short jumpscare.
+- Stop the normal gameplay loop.
+- Display a game-over screen.
+- Show the current night.
+- Provide a restart option.
+- Provide a return-to-menu option.
+
+The jumpscare should be brief and non-graphic.
+
+Do not make the game-over screen a static image with no interaction.
+
+---
+
+# 18. AUDIO DESIGN
+
+Audio is extremely important.
+
+Create a layered soundscape.
+
+Include:
+- Low ambient room noise
+- Fluorescent light hum
+- Fan noise
+- Distant mechanical sounds
+- Ventilation sounds
+- Footsteps
+- Metal movement
+- Camera static
+- Music-box melody
+- Enemy-specific audio cues
+- Warning sounds
+- Short jumpscare sound effects
+
+Audio should provide gameplay information.
+
+For example:
+- Vent movement should be audible.
+- Mangle should produce static.
+- The music box should become more urgent when low.
+- Enemy movement should have recognizable sound cues.
+
+Include:
+- Master volume
+- Music volume
+- Sound-effects volume
+- Mute option
+
+Do not use copyrighted original recordings.
+
+Use original sound effects, generated placeholders, or properly licensed audio.
+
+---
+
+# 19. USER INTERFACE
+
+The interface must be functional and visually consistent.
+
+The office HUD should display:
+- Current time
+- Current night
+- Flashlight status
+- Music-box status
+- Camera status
+- Threat warnings
+
+The camera interface should display:
+- Camera number
+- Room name
+- Map
+- Selected camera
+- Music-box control when appropriate
+
+The settings interface should include:
+- Master volume
+- Music volume
+- Sound effects volume
+- Brightness
+- Mouse sensitivity
+- Fullscreen
+- Reduced flashing
+
+The controls guide should clearly explain all controls.
+
+---
+
+# 20. KEYBOARD AND MOUSE CONTROLS
+
+Implement the following controls.
+
+## Original-style PC control
+
+- CTRL — Hold to activate the flashlight.
+- Mouse movement — Move the cursor around the office and interface.
+- Left mouse button — Interact with interface controls.
+- Camera map buttons — Select security cameras.
+- On-screen monitor control — Raise or lower the camera monitor.
+- On-screen disguise control — Wear or remove the disguise.
+- On-screen vent buttons — Inspect the left and right vents.
+- On-screen winding button — Hold to wind the music box on CAM 11.
+
+## Optional keyboard shortcuts for this recreation
+
+- SPACE — Toggle the camera monitor.
+- Q — Toggle the disguise.
+- A — Activate the left vent light.
+- D — Activate the right vent light.
+- E — Hold to wind the music box while CAM 11 is selected.
+- CTRL — Hold to activate the flashlight.
+- ESC — Pause the game or open the pause menu.
+
+These keyboard shortcuts are additional controls for this recreation.
+
+The mouse-based controls must remain available.
+
+Do not remove the on-screen controls.
+
+The E key must not wind the music box when another camera is selected.
+
+CTRL must not activate the flashlight while:
+- The camera monitor is raised.
+- The disguise is being worn.
+- The flashlight battery is empty.
+- Balloon Boy has disabled the flashlight.
+
+---
+
+# 21. SAVE SYSTEM
+
+Use browser local storage.
+
+Save:
+- Unlocked nights
+- Completed nights
+- Custom Night settings
+- Audio settings
+- Display settings
+- Control preferences
+
+The game must preserve progress after refreshing the page.
+
+Provide a reset-progress option in settings.
+
+---
+
+# 22. DEVELOPMENT ORDER
+
+Build the game in this order.
+
+PHASE 1:
+- Main menu
+- Office environment
+- Basic visual presentation
+
+PHASE 2:
+- Camera monitor
+- Complete camera map
+- Twelve camera locations
+
+PHASE 3:
+- Music-box system
+- Flashlight
+- Vent lights
+- Disguise
+
+PHASE 4:
+- Enemy state machines
+- One enemy at a time
+- Enemy movement and camera visibility
+
+PHASE 5:
+- Game-over system
+- Victory system
+- Night progression
+
+PHASE 6:
+- Custom Night
+- Rare encounters
+- Audio
+- Save system
+
+PHASE 7:
+- Visual polish
+- Lighting
+- Animation
+- Performance optimization
+
+Do not skip directly to the final visual polish while the gameplay systems remain broken.
+
+---
+
+# 23. TESTING REQUIREMENTS
+
+Before declaring the project complete, test the following:
+
+1. The player can start a night.
+2. The office is fully visible.
+3. The camera monitor opens.
+4. The camera monitor closes.
+5. All twelve cameras are selectable.
+6. Each camera displays the correct room.
+7. Animatronics change positions.
+8. The music box can be wound on CAM 11.
+9. The music-box meter decreases over time.
+10. The flashlight works with CTRL.
+11. The flashlight battery decreases.
+12. The left vent light works.
+13. The right vent light works.
+14. The disguise works.
+15. Enemies enter the office.
+16. Correct defenses cause enemies to retreat.
+17. Incorrect defenses cause game over.
+18. Balloon Boy disables the flashlight.
+19. Withered Foxy responds to flashlight flashes.
+20. The Puppet responds to music-box depletion.
+21. The clock reaches 6:00 AM.
+22. Victory unlocks the next night.
+23. Custom Night settings work.
+24. Progress is saved.
+25. Restarting the game resets the current night correctly.
+
+If any of these systems are broken, repair them before adding more content.
+
+---
+
+# 24. FINAL EXPECTATION
+
+Create a visually detailed, atmospheric, and genuinely playable FNAF 2-inspired survival horror game.
+
+The office must feel like a real place.
+
+The camera map must represent a coherent building.
+
+The rooms must have distinct visual identities.
+
+The animatronics must behave according to recognizable gameplay patterns.
+
+The player must be forced to multitask.
+
+The music box must create constant pressure.
+
+The flashlight and disguise must have meaningful defensive roles.
+
+The game must be challenging but fair.
+
+Do not deliver only a design document.
+
+Do not deliver only a screenshot.
+
+Do not deliver a static interface.
+
+Build the actual game project, test it, and fix the broken mechanics.
+
+If you cannot implement a feature perfectly, create a functional approximation rather than leaving it unfinished.
+
+The final result should feel like a complete, playable night inside a detailed animatronic restaurant.

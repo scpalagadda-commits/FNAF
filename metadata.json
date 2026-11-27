@@ -1,0 +1,6 @@
+{
+  "name": "Five Nights at Freddy's 2 — Browser Edition",
+  "description": "A complete playable survival-horror browser game featuring 12 security cameras, a music box, flashlight, ventilation lights, Freddy disguise, and 11 animatronic AIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
